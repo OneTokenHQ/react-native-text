@@ -2803,9 +2803,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@onekeyfe/react-native-text-input@workspace:.":
+"@1tokenfe/react-native-text-input@workspace:.":
   version: 0.0.0-use.local
-  resolution: "@onekeyfe/react-native-text-input@workspace:."
+  resolution: "@1tokenfe/react-native-text-input@workspace:."
   dependencies:
     "@commitlint/config-conventional": ^17.0.2
     "@evilmartians/lefthook": ^1.5.0

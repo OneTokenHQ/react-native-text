@@ -633,7 +633,7 @@ export const Commands: NativeCommands = codegenNativeCommands<NativeCommands>({
 });
 
 export const __INTERNAL_VIEW_CONFIG: PartialViewConfig = {
-  uiViewClassName: 'OneKeyTextInput',
+  uiViewClassName: 'OneTokenTextInput',
   bubblingEventTypes: {
     topBlur: {
       phasedRegistrationNames: {
@@ -759,7 +759,7 @@ export const __INTERNAL_VIEW_CONFIG: PartialViewConfig = {
 };
 
 let AndroidTextInputNativeComponent = NativeComponentRegistry.get<NativeProps>(
-  'OneKeyTextInput',
+  'OneTokenTextInput',
   () => __INTERNAL_VIEW_CONFIG,
 );
 
